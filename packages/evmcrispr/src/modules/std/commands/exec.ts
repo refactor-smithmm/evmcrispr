@@ -21,7 +21,7 @@ export function exec(
 ): ActionFunction {
   return async () => {
     try {
-      const targetApp = module.evm.resolver.resolveApp(appIdentifier);
+      const targetApp = module.evm.resolver.resolveEntity(appIdentifier);
       const [, paramTypes] = getFunctionParams(
         functionName,
         targetApp.abiInterface,
